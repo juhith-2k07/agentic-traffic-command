@@ -1,0 +1,32 @@
+{
+  "KA01AB1234": {
+    "owner_name": "Aarav Sharma",
+    "vehicle_type": "Motorcycle",
+    "vehicle_model": "Honda CB350",
+    "email": "aarav.sharma.demo@example.com"
+  },
+  "KA05CD5678": {
+    "owner_name": "Priya Nair",
+    "vehicle_type": "Car",
+    "vehicle_model": "Hyundai i20",
+    "email": "priya.nair.demo@example.com"
+  },
+  "KA03EF9012": {
+    "owner_name": "Rohan Kulkarni",
+    "vehicle_type": "Motorcycle",
+    "vehicle_model": "Royal Enfield Classic",
+    "email": "rohan.kulkarni.demo@example.com"
+  },
+  "KA02GH3456": {
+    "owner_name": "Meera Reddy",
+    "vehicle_type": "Car",
+    "vehicle_model": "Tata Nexon",
+    "email": "meera.reddy.demo@example.com"
+  },
+  "KA09MN4321": {
+    "owner_name": "Juhith",
+    "vehicle_type": "Hyundai i20",
+    "vehicle_model": "Hyundai i20",
+    "email": "asalapuramjuhith@gmail.com"
+  }
+}
